@@ -1,0 +1,7 @@
+.venv/
+venv/
+data/raw/
+data/processed/autoscout24_used_clean.csv
+.ipynb_checkpoints/
+__pycache__/
+.idea/
